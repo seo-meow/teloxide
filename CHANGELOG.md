@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Some dependencies was bumped: `derive_more` to `2.0.1`, `deadpool-redis` to `0.22.0` ([#1408](https://github.com/teloxide/teloxide/pull/1408))
+- MSRV (Minimal Supported Rust Version) was bumped from `1.82` to `1.85` (quinn-proto 0.11.19 needs getrandom 0.4, edition 2024)
 
 ## 0.17.0 - 2025-07-11
 
